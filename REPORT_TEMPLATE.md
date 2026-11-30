@@ -3,14 +3,15 @@
 Export this file as a PDF named `Report_<Theme>_<LastName1>_<LastName2>.pdf` and submit it on Canvas.
 
 ## 1. Team and project
-- Project option: GridRestore / ShipSmart / BloodLink
-- Student A (Parts 1, 2, 3, 7):
-- Student B (Parts 4, 5, 6):
-- Why we chose this project (2-3 sentences):
+- Project option: ShipSmart
+- Student A : **Caleb McMullin**
+- Student B : **Emily Velasco**
+- Student C : **Bryan Zavala**
+- Why we chose this project: We chose it since it brings an interesting real world problem that aligns good with the team's skills and interests.
 
 ## 2. Links
 - Live app (Streamlit Community Cloud): https://
-- GitHub repository: https://
+- GitHub repository: https://github.com/calebmcmullin/ShipSmart
 
 ## 3. Self-check result
 Paste a screenshot of `python check_project.py` (the summary lines).
@@ -48,4 +49,4 @@ Using your app, describe one setting where greedy loses to DP. Give the numbers 
 Two limitations of your app or of the simulated data.
 
 ## 9. Contributions
-Each student writes 2-3 sentences on what they built and tested.
+**Caleb McMullin:** I built and managed the git repo and worked on implementing the sorting and searching algorithms. I also helped debug and test the application.
