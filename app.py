@@ -2,11 +2,9 @@
 Each tab calls your functions in core.py. A tab shows "Not implemented yet"
 until the function it needs works. You may improve the look of this app."""
 import html
-
 import altair as alt
 import pandas as pd
 import streamlit as st
-
 import core
 import glue
 import theme as T
