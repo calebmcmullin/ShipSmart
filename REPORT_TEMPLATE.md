@@ -77,4 +77,5 @@ Brute force would have to check 50! possible routes, which would take an unreali
 
 ## 9. Contributions
 **Caleb McMullin:** I built and managed the git repo and worked on implementing the sorting and searching algorithms. I also helped debug and test the application.
+
 **Emily Velasco:** I implemented greedy and dynamic programming algorithms.  I tested and debugged parts of the application as well.
