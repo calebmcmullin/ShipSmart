@@ -7,7 +7,6 @@ Export this file as a PDF named `Report_<Theme>_<LastName1>_<LastName2>.pdf` and
 - Project option: ShipSmart
 - Student A : **Caleb McMullin**
 - Student B : **Emily Velasco**
-- Student C : **Bryan Zavala**
 - Why we chose this project: We chose it since it brings an interesting real world problem that aligns good with the team's skills and interests.
 
 ## 2. Links
